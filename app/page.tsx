@@ -4,6 +4,7 @@ import { useState } from "react"
 import { Sidebar } from "@/components/layout/sidebar"
 import { InicioSection } from "@/components/sections/inicio"
 import { LayoutsSection } from "@/components/sections/layouts-section"
+import { ProdutosSection } from "@/components/sections/produtos-section"
 import { StorageProvider } from "@/components/providers/storage-provider"
 
 export default function HomePage() {
@@ -14,7 +15,7 @@ export default function HomePage() {
       case "inicio":
         return <InicioSection />
       case "produtos":
-        return <div className="p-8">Seção Produtos (em desenvolvimento)</div>
+        return <ProdutosSection />
       case "layouts":
         return <LayoutsSection />
       case "configuracoes":
