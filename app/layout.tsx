@@ -1,3 +1,4 @@
+import "./globals.css"
 import type React from "react"
 import { Inter } from "next/font/google"
 
@@ -14,9 +15,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     </html>
   )
 }
-
-
-import './globals.css'
 
 export const metadata = {
       generator: 'v0.app'
